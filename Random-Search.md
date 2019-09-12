@@ -1,3 +1,4 @@
+`
 Algorithmically::Stochastic::RandomSearch.new do |config|
   config.problem_size = 10
   config.maximum_iterations = 10
@@ -6,3 +7,4 @@ Algorithmically::Stochastic::RandomSearch.new do |config|
 end
 
 Algorithmically::Stochastic::RandomSearch.best_solution
+`
